@@ -1,0 +1,8 @@
+C:\Users\Yonela\Downloads\Student_Support_Insights_Tool_ACADEMIC_UI_REDESIGN_Yonela_Jongola\student-support-insights-tool-clean\artifacts\obj\Release\net10.0\StudentSupportInsights.csproj.AssemblyReference.cache
+C:\Users\Yonela\Downloads\Student_Support_Insights_Tool_ACADEMIC_UI_REDESIGN_Yonela_Jongola\student-support-insights-tool-clean\artifacts\obj\Release\net10.0\rpswa.dswa.cache.json
+C:\Users\Yonela\Downloads\Student_Support_Insights_Tool_ACADEMIC_UI_REDESIGN_Yonela_Jongola\student-support-insights-tool-clean\artifacts\obj\Release\net10.0\StudentSupportInsights.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yonela\Downloads\Student_Support_Insights_Tool_ACADEMIC_UI_REDESIGN_Yonela_Jongola\student-support-insights-tool-clean\artifacts\obj\Release\net10.0\StudentSupportInsights.AssemblyInfoInputs.cache
+C:\Users\Yonela\Downloads\Student_Support_Insights_Tool_ACADEMIC_UI_REDESIGN_Yonela_Jongola\student-support-insights-tool-clean\artifacts\obj\Release\net10.0\StudentSupportInsights.AssemblyInfo.cs
+C:\Users\Yonela\Downloads\Student_Support_Insights_Tool_ACADEMIC_UI_REDESIGN_Yonela_Jongola\student-support-insights-tool-clean\artifacts\obj\Release\net10.0\StudentSupportInsights.csproj.CoreCompileInputs.cache
+C:\Users\Yonela\Downloads\Student_Support_Insights_Tool_ACADEMIC_UI_REDESIGN_Yonela_Jongola\student-support-insights-tool-clean\artifacts\obj\Release\net10.0\StudentSupportInsights.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Yonela\Downloads\Student_Support_Insights_Tool_ACADEMIC_UI_REDESIGN_Yonela_Jongola\student-support-insights-tool-clean\artifacts\obj\Release\net10.0\StudentSupportInsights.MvcApplicationPartsAssemblyInfo.cache
